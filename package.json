@@ -1,0 +1,21 @@
+{
+  "name": "newsscraper",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "deploy": "pm2 start cronjob.config.js"
+  },
+  "author": "Heidi",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.6.3",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "googleapis": "^39.2.0",
+    "lint": "^0.8.19",
+    "moment": "^2.30.1",
+    "utils-heidi": "^0.0.9"
+  }
+}
