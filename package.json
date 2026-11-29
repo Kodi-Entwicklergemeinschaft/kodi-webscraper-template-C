@@ -8,7 +8,7 @@
     "deploy": "pm2 start cronjob.config.js"
   },
   "author": "Heidi",
-  "license": "ISC",
+  "license": "EUPL-1.2",
   "dependencies": {
     "axios": "^1.6.3",
     "dotenv": "^16.3.1",
@@ -19,3 +19,4 @@
     "utils-heidi": "^0.0.9"
   }
 }
+
